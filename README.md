@@ -4,7 +4,8 @@ Your handy, offline notebook for written notes, audio recordings and searchable 
 
 ## Download
 - [Stable v2.0](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.0)
-- [Beta v2.1](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.1-beta)
+- [Beta v2.2](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.2-beta)
+- [Previous beta v2.1](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.1-beta)
 - [All releases](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases)
 
 Android 8+ (arm64-v8a or x86_64). Back up your notes and install the APK over your existing Voicefold installation. Never uninstall just to get past a signature error. Backups are unencrypted.
@@ -15,3 +16,9 @@ Android 8+ (arm64-v8a or x86_64). Back up your notes and install the APK over yo
 This repository distributes official signed APKs and public documentation. The automatically generated GitHub source archives contain these public documents only.
 
 Copyright © 2026 Sanjay Kumaran V. All rights reserved for original Voicefold materials. Third-party components retain their licenses. See [notices](NOTICE.md).
+
+## Updates
+
+In 2.2 beta, open the home menu and choose **App updates**. Use Check now, or opt in to automatic checks when opening the app (at most daily). The check uses GitHub's public release API over HTTPS. It sends no notes, transcripts or recordings. If a newer published version is available, you can open the official release page and install the signed APK. Android checks the app's signing identity. No automatic installation or separate installer permission is requested.
+
+The 2.0 and 2.1 APKs were migrated byte-for-byte from the original repository and downloaded again to verify the published files. For legacy 2.1 and earlier, Voicefold itself has no Internet permission. [Previous privacy policy](release-policies/PRIVACY-2.1.md).

@@ -1,6 +1,6 @@
-# Voicefold 2.1 beta user guide
+# Voicefold 2.2 beta user guide
 
-Voicefold records and organizes audio and written notes locally. It bundles multilingual Whisper Base and has no Internet permission. There is no account or transcription quota.
+Voicefold records and organizes audio and written notes locally. It bundles multilingual Whisper Base and works offline. There is no account or transcription quota.
 
 ## Upgrade
 
@@ -40,7 +40,7 @@ The included model is [ggml-base-q5_1.bin](https://huggingface.co/ggerganov/whis
 
 To try another size, download an optional multilingual [Tiny](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny-q5_1.bin) or [Small](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small-q5_1.bin) file separately. Go to **Offline transcription → Whisper → Import a model** and select the downloaded file. Only the recognized upstream Tiny and Small multilingual Q5_1 files are accepted. The app verifies each against a pinned SHA-256 value. The bundled Base model stays available.
 
-For build instructions and the source layout, see the [project README](../README.md#build-from-source).
+For downloads and support, see the [project README](README.md).
 
 ## Backup limits
 
@@ -58,3 +58,7 @@ Choose **Restore from backup** and select the original Voicefold ZIP. Review the
 | Single index line | 4,194,304 characters |
 
 These limits apply to backups. They do not limit the number of notes you can keep in the app. Leave room for the temporary ZIP, restored media, database growth and at least 64 MiB of spare storage. Repacking the archive with a different tool, adding a ZIP comment or adding unrelated files can make the backup unreadable. If a backup fails, discard the incomplete copy and retain your original notes. Export individual notes separately if your library exceeds these limits.
+
+## App updates
+
+Under the home menu, open **App updates** and tap **Check now**. Enable automatic checks if you want an in-app prompt when a newer version is published. Checks are disabled by default and run at most once a day during an app opening. Follow the official release page in your browser and install the signed APK over Voicefold after backing up. You can use the core app without connecting to the Internet.

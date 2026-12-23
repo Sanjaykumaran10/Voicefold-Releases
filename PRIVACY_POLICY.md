@@ -1,8 +1,12 @@
 # Voicefold privacy policy
 
-**Voicefold 2.1 beta · 23 December 2026**
+**Voicefold 2.2 beta · 23 December 2026**
 
-Voicefold is an Android notebook for typed and recorded notes. The app has no Internet permission. It has no accounts, ads, analytics SDKs, remote crash reporting or automatic cloud sync. The developer does not receive your recordings, notes or usage history through the app.
+Voicefold is an Android notebook for typed and recorded notes. The app has Internet permission for optional release checks only. It has no accounts, ads, analytics SDKs, remote crash reporting or automatic cloud sync. The developer does not receive your recordings, notes or usage history through the app.
+
+## Optional update checks
+
+In App updates, choose Check now or enable automatic checks (off by default, at most once daily when opening the app). The request is sent over HTTPS to the public GitHub releases API with a generic Voicefold user agent. GitHub receives normal request metadata, including your IP address. Voicefold does not send note content, audio, transcripts, account credentials or device identifiers. The app opens the official release page only at your request. Offline features work without checks. See [GitHub privacy](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## On your phone
 
