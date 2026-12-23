@@ -1,0 +1,26 @@
+# Voicefold privacy policy
+
+**Voicefold 2.1 beta · 23 December 2026**
+
+Voicefold is an Android notebook for typed and recorded notes. The app has no Internet permission. It has no accounts, ads, analytics SDKs, remote crash reporting or automatic cloud sync. The developer does not receive your recordings, notes or usage history through the app.
+
+## On your phone
+
+- Microphone access is used for recordings you start. A foreground service keeps capture running when you switch apps or lock the screen. Use Save or Discard to stop it. Optional notifications show recording status and a Save control.
+- Audio, written notes, folder names, timestamps, transcripts, preferences and imported speech models live in app-private storage. The search database also contains transcript text. Voicefold uses Android's app sandbox. It does not provide a separate lock or app-level encryption.
+- Speech recognition runs locally. Live preview can write temporary audio before producing a recording. Interrupted recordings may be recovered into Inbox on the next launch.
+- The app requests exclusion from Android automatic backup and device transfer. Keep a separate private backup before changing devices.
+
+## Copies outside Voicefold
+
+When you export or back up, Android lets you choose the file location. The resulting files are **unencrypted**. A storage provider you select may upload them under its own policy. Copying text places it on the system clipboard. Downloads of optional models happen in your browser.
+
+When you choose a backup for restore, Voicefold stages a copy in private cache to show a preview. It removes that copy after cancellation, completion or a handled failure. Leftover staging files are cleared when the database helper starts in a new process.
+
+## Control and deletion
+
+Use the note menu to delete a note and its associated local audio and text. Uninstalling or clearing app data removes the app's private data. Delete exported files and backups separately. Android settings let you revoke microphone and notification permissions. Only record people with appropriate permission.
+
+## Contact
+
+Use the [project issues page](https://github.com/Sanjaykumaran10/Voicefold-Releases/issues) for general questions. It is public. Do not include personal notes, audio, credentials or backup files. For sensitive reports, read the [security policy](SECURITY.md).
