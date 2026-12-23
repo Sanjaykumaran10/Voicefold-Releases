@@ -1,4 +1,4 @@
-# Voicefold 2.2 beta user guide
+# Voicefold 2.3 beta user guide
 
 Voicefold records and organizes audio and written notes locally. It bundles multilingual Whisper Base and works offline. There is no account or transcription quota.
 
@@ -62,3 +62,5 @@ These limits apply to backups. They do not limit the number of notes you can kee
 ## App updates
 
 Under the home menu, open **App updates** and tap **Check now**. Enable automatic checks if you want an in-app prompt when a newer version is published. Checks are disabled by default and run at most once a day during an app opening. Follow the official release page in your browser and install the signed APK over Voicefold after backing up. You can use the core app without connecting to the Internet.
+
+The App updates dialog shows whether automatic checks are on and the time of the last check attempt.

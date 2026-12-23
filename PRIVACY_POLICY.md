@@ -1,6 +1,6 @@
 # Voicefold privacy policy
 
-**Voicefold 2.2 beta · 23 December 2026**
+**Voicefold 2.3 beta · 23 December 2026**
 
 Voicefold is an Android notebook for typed and recorded notes. The app has Internet permission for optional release checks only. It has no accounts, ads, analytics SDKs, remote crash reporting or automatic cloud sync. The developer does not receive your recordings, notes or usage history through the app.
 

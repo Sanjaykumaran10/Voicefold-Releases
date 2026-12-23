@@ -4,7 +4,8 @@ Your handy, offline notebook for written notes, audio recordings and searchable 
 
 ## Download
 - [Stable v2.0](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.0)
-- [Beta v2.2](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.2-beta)
+- [Beta v2.3](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.3-beta)
+- [Previous beta v2.2](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.2-beta)
 - [Previous beta v2.1](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.1-beta)
 - [All releases](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases)
 
@@ -19,6 +20,8 @@ Copyright © 2026 Sanjay Kumaran V. All rights reserved for original Voicefold m
 
 ## Updates
 
-In 2.2 beta, open the home menu and choose **App updates**. Use Check now, or opt in to automatic checks when opening the app (at most daily). The check uses GitHub's public release API over HTTPS. It sends no notes, transcripts or recordings. If a newer published version is available, you can open the official release page and install the signed APK. Android checks the app's signing identity. No automatic installation or separate installer permission is requested.
+In 2.2 beta and later, open the home menu and choose **App updates**. Use Check now, or opt in to automatic checks when opening the app (at most daily). The check uses GitHub's public release API over HTTPS. It sends no notes, transcripts or recordings. If a newer published version is available, you can open the official release page and install the signed APK. Android checks the app's signing identity. No automatic installation or separate installer permission is requested.
 
 The 2.0 and 2.1 APKs were migrated byte-for-byte from the original repository and downloaded again to verify the published files. For legacy 2.1 and earlier, Voicefold itself has no Internet permission. [Previous privacy policy](release-policies/PRIVACY-2.1.md).
+
+Version 2.3 beta shows automatic-check status and the last update check attempt in the App updates dialog.

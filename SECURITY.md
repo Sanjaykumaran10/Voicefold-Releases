@@ -2,7 +2,7 @@
 
 ## Test builds
 
-Version 2.2 is a public beta. Back up your library before updating. Open **Privacy & data** in the home menu for permissions, storage and deletion details. Keep your backups private and import only ones you trust. There is no app lock or encrypted backup in this version.
+Version 2.3 is a public beta. Back up your library before updating. Open **Privacy & data** in the home menu for permissions, storage and deletion details. Keep your backups private and import only ones you trust. There is no app lock or encrypted backup in this version.
 
 ## Report a concern
 
@@ -16,7 +16,7 @@ Use the [project releases](https://github.com/Sanjaykumaran10/Voicefold-Releases
 apksigner verify --print-certs Voicefold-2.1-beta.apk
 ```
 
-The expected signing certificate SHA-256 for the 2.0, 2.1 beta and 2.2 beta releases is `54099400aacd6af8ef29a4a98da403d66df14a66a980dadda05930d5690af83e`. Never uninstall a working copy just to get around a signing mismatch.
+The expected signing certificate SHA-256 for the 2.0, 2.1 beta and 2.2 beta and 2.3 beta releases is `54099400aacd6af8ef29a4a98da403d66df14a66a980dadda05930d5690af83e`. Never uninstall a working copy just to get around a signing mismatch.
 
 ## Update checks
 
