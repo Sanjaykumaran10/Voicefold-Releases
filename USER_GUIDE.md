@@ -1,4 +1,4 @@
-# Voicefold 2.3 beta user guide
+# Voicefold 2.3 user guide
 
 Voicefold records and organizes audio and written notes locally. It bundles multilingual Whisper Base and works offline. There is no account or transcription quota.
 

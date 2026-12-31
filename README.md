@@ -3,8 +3,9 @@
 Your handy, offline notebook for written notes, audio recordings and searchable transcripts. Organize everything with folders and nested folders.
 
 ## Download
-- [Stable v2.0](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.0)
-- [Beta v2.3](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.3-beta)
+- [Stable v2.3](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.3)
+- [Previous stable v2.0](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.0)
+- [Previous beta v2.3](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.3-beta)
 - [Previous beta v2.2](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.2-beta)
 - [Previous beta v2.1](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases/tag/v2.1-beta)
 - [All releases](https://github.com/Sanjaykumaran10/Voicefold-Releases/releases)
@@ -24,4 +25,4 @@ In 2.2 beta and later, open the home menu and choose **App updates**. Use Check 
 
 The 2.0 and 2.1 APKs were migrated byte-for-byte from the original repository and downloaded again to verify the published files. For legacy 2.1 and earlier, Voicefold itself has no Internet permission. [Previous privacy policy](release-policies/PRIVACY-2.1.md).
 
-Version 2.3 beta shows automatic-check status and the last update check attempt in the App updates dialog.
+Version 2.3 shows automatic-check status and the last update check attempt in the App updates dialog.
