@@ -1,6 +1,6 @@
 # Voicefold privacy policy
 
-**Voicefold 2.3 · 31 December 2026**
+**Voicefold 2.4.1 · 31 December 2026**
 
 Voicefold is an Android notebook for typed and recorded notes. The app has Internet permission for optional release checks only. It has no accounts, ads, analytics SDKs, remote crash reporting or automatic cloud sync. The developer does not receive your recordings, notes or usage history through the app.
 
@@ -11,15 +11,15 @@ In App updates, choose Check now or enable automatic checks (off by default, at 
 ## On your phone
 
 - Microphone access is used for recordings you start. A foreground service keeps capture running when you switch apps or lock the screen. Use Save or Discard to stop it. Optional notifications show recording status and a Save control.
-- Audio, written notes, folder names, timestamps, transcripts, preferences and imported speech models live in app-private storage. The search database also contains transcript text. Voicefold uses Android's app sandbox. It does not provide a separate lock or app-level encryption.
+- Audio, written notes, folder names, timestamps, transcripts, preferences and imported speech models live in app-private storage. The search database also contains transcript text. Voicefold uses Android's app sandbox. The optional app lock stores a salted password verifier and permits Android biometrics when explicitly enabled. It gates app access rather than encrypting local audio or the database.
 - Speech recognition runs locally. Live preview can write temporary audio before producing a recording. Interrupted recordings may be recovered into Inbox on the next launch.
 - The app requests exclusion from Android automatic backup and device transfer. Keep a separate private backup before changing devices.
 
 ## Copies outside Voicefold
 
-When you export or back up, Android lets you choose the file location. The resulting files are **unencrypted**. A storage provider you select may upload them under its own policy. Copying text places it on the system clipboard. Downloads of optional models happen in your browser.
+When you export or back up, Android lets you choose the file location. Individual exports and ordinary ZIP backups are unencrypted. If you enable password protection for full backups, the complete ZIP contents are encrypted on the device; the backup password is not stored and cannot be recovered. A storage provider you select may upload them under its own policy. Copying text places it on the system clipboard. Downloads of optional models happen in your browser.
 
-When you choose a backup for restore, Voicefold stages a copy in private cache to show a preview. It removes that copy after cancellation, completion or a handled failure. Leftover staging files are cleared when the database helper starts in a new process.
+When you choose a backup for restore, Voicefold stages a copy (decrypted locally if needed) in private cache to show a preview. It removes that copy after cancellation, completion or a handled failure. Leftover staging files are cleared when the database helper starts in a new process.
 
 ## Control and deletion
 

@@ -1,10 +1,10 @@
-# Voicefold 2.3 user guide
+# Voicefold 2.4.1 user guide
 
 Voicefold records and organizes audio and written notes locally. It bundles multilingual Whisper Base and works offline. There is no account or transcription quota.
 
 ## Upgrade
 
-Back up your current notes first. Install the supplied signed APK over version 1 or 2.0 and select **Update**. Keep the existing app installed. If Android refuses the update, keep your old installation and its data until you have verified a backup. The packaged APK and the source project have the same package ID. A locally signed debug build will use a different signing key.
+Back up your current notes first. Install the supplied signed APK over an earlier signed Voicefold version and select **Update**. Keep the existing app installed. If Android refuses the update, keep your old installation and its data until you have verified a backup. The packaged APK and the source project have the same package ID. A locally signed debug build will use a different signing key.
 
 ## Organize
 
@@ -30,9 +30,13 @@ Tap the mode just above **Write** and **Record**, or open **Offline transcriptio
 
 A successful transcription creates a UTF-8 text file beside the audio in app-private storage. Text is indexed in the notes database for offline search. Each pair has a unique ID. For a copy outside Voicefold, choose **Export → Audio + transcript** to save a ZIP containing a matching audio and text file. Individual audio and text exports are also available. New audio normally uses M4A. In Live preview Voicefold temporarily writes 16 kHz mono PCM and keeps the WAV if AAC conversion fails. Allow roughly 115 MB of temporary space per hour of live recording in addition to the final audio.
 
-Open the sliders menu and choose **Back up all folders**. This standard ZIP contains a JSON Lines index with folder paths represented by parent IDs, notes, transcript text and timings, along with the audio files. Keep it in a private location. The ZIP is unencrypted. Make a fresh backup after pending transcripts complete.
+Open the sliders menu and choose **Back up all folders**. The backup archive contains a JSON Lines index with folder paths represented by parent IDs, notes, transcript text and timings, along with the audio files. Keep it in a private location. With **Password-protect full backups** off (default), the ZIP is unencrypted. Enable the setting to choose and confirm a unique passphrase and save an encrypted `.vfb` backup. Keep your password safe: it cannot be recovered. Make a fresh backup after pending transcripts complete.
 
-**Restore from backup** accepts both version 1 and version 2 backups. Import merges folders and skips existing note IDs. Edits on the destination device are preserved. Clearing app data or uninstalling deletes the private copies. There is no vault, lock, encrypted backup or cloud sync in this version.
+**Restore from backup** accepts version 1 and version 2 ZIP backups as well as encrypted `.vfb` files. Enter the original backup password when prompted. Import merges folders and skips existing note IDs. Edits on the destination device are preserved. Clearing app data or uninstalling deletes the private copies. There is no cloud sync.
+
+## App lock
+
+Open the sliders menu → **App lock**. Enable **Password / PIN app lock** to set a password or PIN. You can independently enable enrolled biometrics on supported Android 9+ devices. The lock screen has a Show/Hide control for the password. Confirm your password to turn the app lock off. The lock is off by default and does not encrypt on-device recordings. The backup password and app lock password are separate.
 
 ## Offline models
 
@@ -46,7 +50,7 @@ For downloads and support, see the [project README](README.md).
 
 From the home menu, open **Back up all folders**. Check the warning and choose a private location. After a successful backup, the menu shows the last save time recorded by this version. That time cannot tell you if the file is still available.
 
-Choose **Restore from backup** and select the original Voicefold ZIP. Review the counts before tapping **Restore**. **Cancel** removes the temporary copy. A repeated import skips existing note IDs even when a note has since been edited.
+Choose **Restore from backup** and select the original Voicefold ZIP or encrypted `.vfb` backup. Review the counts before tapping **Restore**. **Cancel** removes the temporary copy. A repeated import skips existing note IDs even when a note has since been edited.
 
 | Check | Maximum |
 | --- | --- |
