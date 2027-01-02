@@ -1,10 +1,14 @@
-# Voicefold 2.4.1 user guide
+# Voicefold 2.5.1 user guide
 
 Voicefold records and organizes audio and written notes locally. It bundles multilingual Whisper Base and works offline. There is no account or transcription quota.
 
 ## Upgrade
 
 Back up your current notes first. Install the supplied signed APK over an earlier signed Voicefold version and select **Update**. Keep the existing app installed. If Android refuses the update, keep your old installation and its data until you have verified a backup. The packaged APK and the source project have the same package ID. A locally signed debug build will use a different signing key.
+
+## Appearance and screen capture privacy
+
+Open Settings using the sliders icon to switch between light and dark themes. Screen capture protection is enabled by default; turn it off in Settings when you want to take screenshots or record the screen, then turn it back on to protect your notes. Theme changes stay in the app.
 
 ## Organize
 
@@ -65,6 +69,6 @@ These limits apply to backups. They do not limit the number of notes you can kee
 
 ## App updates
 
-Under the home menu, open **App updates** and tap **Check now**. Enable automatic checks if you want an in-app prompt when a newer version is published. Checks are disabled by default and run at most once a day during an app opening. Follow the official release page in your browser and install the signed APK over Voicefold after backing up. You can use the core app without connecting to the Internet.
+In the direct GitHub edition, open **App updates** from the settings menu and tap **Check now**. Enable automatic checks if you want an in-app prompt when a newer version is published. Checks are disabled by default and run at most once a day during an app opening. Follow the official release page in your browser and install the signed APK over Voicefold after backing up. You can use the core app without connecting to the Internet.
 
-The App updates dialog shows whether automatic checks are on and the time of the last check attempt.
+The App updates dialog shows whether automatic checks are on and the time of the last check attempt. The offline Uptodown edition has no in-app updater or Internet permission. Update it through the store or install the signed offline edition from the official release page.
