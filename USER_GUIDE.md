@@ -44,7 +44,7 @@ Open the sliders menu → **App lock**. Enable **Password / PIN app lock** to se
 
 ## Offline models
 
-The included model is [ggml-base-q5_1.bin](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-base-q5_1.bin) (59,707,625 bytes). Voicefold reads it directly from the APK. Audio is never sent to a model provider. The native decoder uses [whisper.cpp v1.7.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.7.6). License texts are bundled in the app assets.
+The included model is [ggml-base-q5_1.bin](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-base-q5_1.bin) (59,707,625 bytes). Voicefold reads it directly from the APK. Audio is never sent to a model provider. The native decoder uses [whisper.cpp v1.9.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6). License texts are bundled in the app assets.
 
 To try another size, download an optional multilingual [Tiny](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-tiny-q5_1.bin) or [Small](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small-q5_1.bin) file separately. Go to **Offline transcription → Whisper → Import a model** and select the downloaded file. Only the recognized upstream Tiny and Small multilingual Q5_1 files are accepted. The app verifies each against a pinned SHA-256 value. The bundled Base model stays available.
 
